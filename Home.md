@@ -27,13 +27,13 @@
 
 Если игрок выбирает ждать еще немного, то начинается приключение принцессы и ее рыцаря-спасителя Ричарда
 
-![яндекс Алиса](https://github.com/zaitsevayulia/alice/blob/main/2021-05-19%20(3).png?raw=true)
+![яндекс Алиса](https://github.com/daria-riumkina/alice/blob/main/3%20сцена.jpg?raw=true)
 
 ***
 
 Если же игрок выбирает выбираться самой, то начинается самостоятельное приключение девушки!
 
-![яндекс Алиса](https://github.com/zaitsevayulia/alice/blob/main/2021-05-19%20(3).png?raw=true)
+![яндекс Алиса](https://github.com/daria-riumkina/alice/blob/main/15%20сцена.jpg?raw=true)
 
 **Приятного путешествия вместе с героями!**
 
