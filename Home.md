@@ -5,8 +5,8 @@
 ![логотип](https://github.com/daria-riumkina/alice/blob/main/Лого.png?raw=true)
 
 # Содержание
-1. Как включить игру?
-2. Что интересного ждет тебя в ней?
+1. [Как включить игру?](https://github.com/zaitsevayulia/alice/wiki#Как-включить-игру)
+2. [Что интересного ждет тебя в ней?](https://github.com/zaitsevayulia/alice/wiki/Home/_edit#Что-интересного-ждет-тебя-в-этой-игре)
 
 # Как включить игру?
 1. Зайдите в Яндекс Алису с любого устройства с экраном
